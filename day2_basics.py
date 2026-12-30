@@ -63,3 +63,66 @@ city = input("Enter your city: ")
 
 print("Hello", name)
 print("You live in", city)
+
+# Type Conversion
+
+age = input("Enter your age: ")
+
+print(type(age))
+
+age = int(age)
+
+print(type(age))
+print(age + 5)
+
+# If-else conditions
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("You are an adult")
+else:
+    print("You are a minor")
+
+    # Multiple conditions
+
+marks = int(input("Enter your marks: "))
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 80:
+    print("Grade B")
+elif marks >= 70:
+    print("Grade C")
+elif marks >= 60:
+    print("Grade D")
+else:
+    print("Grade F")
+
+    # Even or Odd Checker
+
+number = int(input("Enter a number: "))
+
+if number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+    number = int(input("Enter a number: "))
+
+if number > 0:
+    print("Positive number")
+elif number < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+if num1 > num2:
+    print("Largest number is", num1)
+elif num2 > num1:
+    print("Largest number is", num2)
+else:
+    print("Both numbers are equal")
