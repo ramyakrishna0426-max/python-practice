@@ -33,6 +33,29 @@ Run the following command in the terminal:
 
 python3 day2_basics.py
 
+## Day 3 - Python Loops (December 31, 2026)
+
+### Topics Learned
+- For loops
+- Range function (start, stop, step)
+- Reverse counting
+- While loops
+- Break and continue statements
+- Combining loops with conditional statements
+- Indentation and debugging
+
+### Programs Completed
+- Printing numbers using loops
+- Even numbers using for and while loops
+- Reverse counting
+- Sum of numbers
+- Multiplication table using user input
+
+### File
+- `day3_loops.py`
+
+**Status: Completed**
+
 ## Author
 
 Ramya Krishna Banka
